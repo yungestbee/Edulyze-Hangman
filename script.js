@@ -13,7 +13,7 @@ const maxGuesses = 6;
 const resetGame = () => {
   wrongGuessCount = 0;
   correctLetters = [];
-  hangmanImage.src = `images/hangman-${wrongGuessCount}.svg`;
+  hangmanImage.src = `images/walking-${wrongGuessCount}.png`;
   guessesText.innerText = `${wrongGuessCount} / ${maxGuesses}`;
   keyboardDiv
     .querySelectorAll("button")
@@ -66,7 +66,7 @@ const initGame = (button, clickedLetter) => {
   } else {
     // updating image and  guessCount if clicked letter doesnt exist
     wrongGuessCount++;
-    hangmanImage.src = `images/hangman-${wrongGuessCount}.svg`;
+    hangmanImage.src = `images/walking-${wrongGuessCount}.png`;
   }
   button.disabled = true;
   guessesText.innerText = `${wrongGuessCount} / ${maxGuesses}`;
